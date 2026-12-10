@@ -23,7 +23,7 @@ The brief appearance of Icarus, who owns no morph in *Metamorphoses*, makes it h
 
 ### Magic is fate
 
-In Wáng Yì-Chiā’s [depiction](https://ycwang-world.com/e0208/) of *Investiture of the Gods*, behind the miraculous magic lies a somber fate. That differs Juliet’s forty-two-hour narcosis from a science fiction. The extraordinary beings endowed with prophetic power tacitly understand fate, even their own downfall.
+In Wang Yi-Chia’s [depiction](https://ycwang-world.com/e0208/) of *Investiture of the Gods*, behind the miraculous magic lies a somber fate. That differs Juliet’s forty-two-hour narcosis from a science fiction. The extraordinary beings endowed with prophetic power tacitly understand fate, even their own downfall.
 
 Technically inseparable character illustrations provide a home for loyal magic. Since Diablo, heads-up displays have finally complemented these stately and elegant corpses, becoming a modern part of them, just like daggars under a dance costume.
 

@@ -1,11 +1,9 @@
 ---
 extra:
   legacy_lang: tok
-  ciemmwue: lon ma Kansu
 title: omekapo, Lánzhōu
 taxonomies:
-  tags: ['Toki Pona']
-category: retrospection
+  tags: ['Toki Pona', 'retrospection']
 ---
 
 tenpo pini lili la, mi tawa weka tan tomo sona lon ma tomo Lánzhōu.

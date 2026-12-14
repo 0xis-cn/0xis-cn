@@ -21,7 +21,7 @@ extra:
 <marquee>The train bound for <span style="filter:blur(2px)">⚿⚿⚿</span> is arriving. Please keep away from the screen door.</marquee>
 
 <figure id=exit8><img src="//drum.matling.fit/sd/universe/exit8-small.png" aria-labelledby=exit8c>
-<figcaption id=exit8c>The exit you have seen? (Image: <cite>The New Yorker</cite>)</figcaption></figure>
+</figure>
 
 <div style="text-align: center; font-family: monospace">
 <a href="https://wordywebring.neocities.org?action=previous">←</a>
@@ -66,9 +66,8 @@ extra:
 
 ### Transfer
 
-- Wiwi Kuan the ‹[pianist using Linux]((https://wiwi.blog/blog/pianist-using-linux/))› was honoured as the pioneer of [Wiwiverse](https://blog.giveanornot.com/center-of-the-universe/) by [sinophonic blogs](https://wiwi.blog/blogroll/). 
-- *Leftfold* lists [blogs the author enjoys](https://www.leftfold.tech/pages/blogroll/).
 - Without [*Tales of Time Forgotten*](https://talesoftimesforgotten.com/) by Spencer McDaniel I would not know [so many people write on classics](https://talesoftimesforgotten.com/other-great-blogs-to-follow/).
+- *Leftfold* lists [blogs the author enjoys](https://www.leftfold.tech/pages/blogroll/).
 - Sorry for the poor planning, but follow the [looong transfer track](/tags/toki-pona) to *sike pona*!
 - No, the entire page was [not subway enough](https://gusbus.space/smallweb-subway/)…
 
@@ -142,7 +141,7 @@ extra:
 </dd>
 <dt>Exit C
 <dd>
-  <a class="ml-card-anchor" href="http://jbr.me.uk/">
+  <a class="ml-card-anchor" href="//laerhsif.com">
 	<img src="https://secure.gravatar.com/avatar/14b4ce64668c9adc85db8f47f35459d1db7a026790e11122cba1f1fcd305829a?s=48&d=mm&r=g" loading=lazy>
 	<h2>钱争予</h2>
 	<span lang=ja>また、一職人である。</span>
@@ -152,19 +151,19 @@ extra:
 	<h2>Stephen Leng</h2>
 	<span>Intellectual History, Philosophy of History, and Theory of Human Nature</span>
   </a>
-  <a class="ml-card-anchor" href="http://www.andrewsun.net/panta_rhei/">
+  <a class="ml-card-anchor" href="http://www.andrewsun.net/panta_rhei/" lang=zh>
 	<h2>孙尉翔</h2>
 	<span>複杂流体实验研究</span>
   </a>
   <a class="ml-card-anchor" href="//ycwang-world.com/">
 	<img src="https://drum.matling.fit/sd/universe/friends-avatar/ycwang.png" loading=lazy>
 	<h2>王溢嘉</h2>
-	<span lang=cjy>生于民国三十九年（1950年—），台中市人</span>
+	<span>王溢嘉所有舊作與新文的官方網站</span>
   </a>
   <a class="ml-card-anchor" href="//stephenwolfram.com">
 	<img src="https://drum.matling.fit/sd/universe/friends-avatar/stephen-wolfram.svg" loading=lazy>
 	<h2>Stephen Wolfram</h2>
-	<span>Harbinger of a new computer science</span>
+	<span>Articles by Stephen Wolfram covering artificial intelligence, computational science and computational thinking, data science, education, future and historical perspectives, sciences, software design, technology, Wolfram products, more</span>
   </a>
 </dd>
 <dt>Exit D

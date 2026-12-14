@@ -11,7 +11,7 @@ custom_head = "<style>h1 { display: none } .ml-card-list h3 { margin-top: 0 }</s
 
 Numerous sinophonic writers adopt a pseudonym ([*hào*, *gō*, *ho*, or *tên hiệu*](https://en.wikipedia.org/wiki/Art_name)) according to their residence or workplace. Liang Keetyau, as a random example, named himself that redundantly translated to „the host of ice-drinker’s studio“.
 
-In [Muqliong Gang](@/blog/2022-05-14-childhood.md), the spiritual homeland of my childhood, I created the Gang-affiliated Ligi Studio around 877 DM. It and Mocsieng Workshop was institutionalised as late Muqliong’s outreach for education, research, and make-believe.
+In [Muqliong Gang](@/blog/2022-05-14.md), the spiritual homeland of my childhood, I created the Gang-affiliated Ligi Studio around 877 DM. It and Mocsieng Workshop was institutionalised as late Muqliong’s outreach for education, research, and make-believe.
 
 We children were vulnerable in defensing our fantasy. Writing down these words, however, I realised that I have done everything possible. Two-years-worth works are not idle daydreams. *Zienndzaehienzhag*, a fiction-themed application (it *was installable*) and one another. Filming and editing of late Muqliong DVs. Visual design and maintenance of a livestream. Failed mechanic-fashional prototype laid in the bungalow. Various works for administrators.
 

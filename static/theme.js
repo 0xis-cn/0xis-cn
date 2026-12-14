@@ -233,13 +233,13 @@ function kasi() {
   const menuBtn = document.querySelector(".ml-menu-button");
   const base = document.getElementById("advanced");
 
-  if (localStorage) {
+  if (localStorage && menuBtn) {
     menuBtn.addEventListener('click', () => localStorage.setItem('jiyi', +menuBtn.parentNode.open));
     if (menuBtn && 1279 < window.innerWidth && (!localStorage || !+localStorage.getItem('jiyi')))
       menuBtn.click();
   }
 
-  setTimeout(() => {
+  setTimeout(function () {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.classList.add("ml-menu-button");
@@ -251,7 +251,7 @@ function kasi() {
     base.appendChild(menu);
   });
 
-  document.querySelector(".ml-drawer")?.addEventListener("click", (e) => {
+  document.querySelector(".ml-drawer")?.addEventListener("click", function (e) {
     if (menuBtn && e.target === e.currentTarget) menuBtn.click();
   });
 }
@@ -265,7 +265,7 @@ function debounce(func, delay = 682, immediate = true) {
   return function (...args) {
     if (timer) clearTimeout(timer);
     if (immediate && !timer) result = func.apply(this, args);
-    timer = setTimeout(() => {
+    timer = setTimeout(function () {
       if (!immediate) result = func.apply(this, args);
       timer = null;
     }, delay);

@@ -8,7 +8,7 @@ custom_head = """<style>
 </style>"""
 +++
 
-This page is a performative list for languages that I speak (or <ml-n>speak not</ml-n>). You might be uninterested in [my linguistic history](@/blog/2025-05-26-my-linguistic-history.md). As you may infer, I love languages for some extent (though I used to see handling more languages unnecessary), and was once a firebrand on language issues. I am a lot more tender now, with an exception to disparage those [deeming most culture as language-dependent](https://zhuanlan.zhihu.com/p/502816847) or *flex the muscle* of some languages. Isn’t it only a small portion of dedicated culture like Klingon that is language-dependent?
+This page is a performative list for languages that I speak (or <ml-n>speak not</ml-n>). You might be uninterested in [my linguistic history](@/blog/2025-05-26.md). As you may infer, I love languages for some extent (though I used to see handling more languages unnecessary), and was once a firebrand on language issues. I am a lot more tender now, with an exception to disparage those [deeming most culture as language-dependent](https://zhuanlan.zhihu.com/p/502816847) or *flex the muscle* of some languages. Isn’t it only a small portion of dedicated culture like Klingon that is language-dependent?
 
 <p lang=cdo>我𣍐仈闽东语，但是<a href="https://lex.matling.fit/divpolis.html">缔城其设定</a>依存伊。</p>
 <p lang=cmn>我的母语是华语。我扃牖而居，曾处杏园而未识鄌风。我不知道那个号偁人人誓愿离开的地方凭何运转，没见过<a href="https://www.diancang.xyz/xueshuzaji/15966/313682.html">雾散的浓重工作服</a>，拆毁的路肩，也无法想象网红街拍店当墟的幽怨，对那里一切都如此隔膜，自然也包括语言。小时候模仿九百公里外偶像的腔口，强以「<a href="https://zh.wikiversity.org/wiki/Subject:%E8%8F%AF%E8%A3%BD%E6%96%B0%E6%BC%A2%E8%AA%9E%E5%8F%8A%E4%B8%AD%E6%96%87%E5%9B%BA%E6%9C%89%E8%AA%9E">华制新汉语与中文固有语</a>」下笔，被要求的汉译名著倒是一本未完，因此我的老师实与胡适异啊。</p>

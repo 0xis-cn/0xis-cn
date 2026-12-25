@@ -32,6 +32,9 @@ title = "物灵"
 [languages.ltc]
 title = "物灵"
 
+[languages.cmn-latn]
+title = "Vutlieng"
+
 [languages.cmn-arab]
 title = "物灵"
 
@@ -56,9 +59,20 @@ backlinks = "链入"
 alt_ap = "回譍"
 author_sign = "◎"
 
+[languages.cmn-latn.translations]
+language_name = "Huaqiuu"
+toc = "Muctsih"
+btn_read = "Szioucdhuc (LEN dzih)"
+higher = "Giew"
+lower = "Sin"
+skip_link = "Tiaw jih jeqven"
+other_languages = "Quayven"
+backlinks = "Liennrup"
+alt_ap = "Hui’iq"
+author_sign = "by"
 
 [languages.ltc.translations]
-language_name = "dummy 语言"
+language_name = "This line is not expected to show up in the output"
 toc = "目次"
 btn_read = "续读 (LEN 字)"
 higher = "旧"
@@ -157,6 +171,7 @@ url = "/blog"
   dng = "Зуəвын"
   art-002 = "Note"
   art-001 = "文"
+  cmn-latn = "Bocven"
   cmn-arab = "ڤٌ"
   ja = "ブログ"
 
@@ -174,6 +189,7 @@ url = "https://lex.matling.fit"
   dng = "Ханҗон хуадян"
   art-002 = "Buku-name"
   art-001 = "含章字典"
+  cmn-latn = "Homjang dzihdieen"
   cmn-arab = "خًجًنْ كتاب"
   ja = "含章字典"
 
@@ -191,6 +207,7 @@ url = "/about/here"
   dng = "Сыйҗяди"
   art-002 = "Ego"
   art-001 = "自己紹介"
+  cmn-latn = "Cuanyu"
   cmn-arab = "أنا"
   ja = "につき"
 
@@ -208,5 +225,6 @@ url = "/about/metro"
   dng = "Тамыр"
   art-002 = "Unda-rela"
   art-001 = "電車"
+  cmn-latn = "Dhihtiet"
   cmn-arab = "خوَباً"
   ja = "ちかてつ"
